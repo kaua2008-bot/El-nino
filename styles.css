@@ -205,106 +205,6 @@
 
 
 /* =================================================================== */
-/* CONTEÚDOS DE AVISO */
-/* =================================================================== */
-.conteudo-aviso{
-    display: flex;
-    justify-content: space-around;
-}
-.texto-alerta{
-    max-width: 700px;
-    min-width: 700px;
-    align-items: center;
-    text-align: center;
-    display: flex;
-}
-.seca{
-    background-color: #F6D1C5;
-    min-width: 700px;
-    max-width: 700px;
-    font-size: large;
-    align-items: center;
-    padding: 20px;
-    display: flex;
-    align-items: flex-start;
-}
-.enchente{
-    background-color: #B0DAFF;
-    min-width: 700px;
-    max-width: 700px;
-    font-size: large;
-    align-items: center;
-    padding: 20px;
-    display: flex;
-    align-items: flex-start;
-}
-.ver-guia-s{
-    background-color: #FF5722;
-    padding: 5px 0;
-    color: white;
-    border-radius: 20px;
-}
-.ver-guia-e{
-    background-color: #003087;
-    padding: 5px 0;
-    color: white;
-    border-radius: 20px;
-}
-
-/* =================================================================== */
-/* CONTATOS DE EMERGÊNCIA */
-/* =================================================================== */
-.emergencia {
-    width: 100%;
-    min-height: 590px;
-    padding: 15px;
-    font-family: Arial, Helvetica, sans-serif;
-}
-.emergencia-container {
-    background-color: #edeef8;
-    border-radius: 40px;
-    width: 230px;
-    height: 136px;
-    display: flex;
-    align-items: center;
-}
-.emergencia-titulo {
-    width: 140px;
-    margin: 0 auto;
-}
-.imgEmergencia {
-    width: 67px;
-    display: flex;
-    object-fit: contain;
-}
-.imgTelefone {
-    width: 41px;
-}
-.foneEmergencia {
-    display: flex;
-}
-.btnLigar {
-    background-color: #ff5722;
-    color: #ffffff;
-    border-radius: 11px;
-    font-size: 22px;
-    border: none;
-}
-.btnLigar-azul {
-    background-color: #1c60b9;
-}
-.emergenciaCenter{
-    justify-content: center;
-    margin: 0 auto;
-}
-.emergencia-grid{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 80px;
-    width: 100%;
-}
-
-/* =================================================================== */
 /* HERO SECTION */
 /* =================================================================== */
 .hero-section {
@@ -446,6 +346,29 @@
     transform: translateY(-1px);
   }
   
+/* =================================================================== */
+/* RESUMO NOTÍCIAS */
+/* =================================================================== */
+.resumo-noticias-topo{
+    display: flex;
+    gap: 30px;
+    padding-top: 15px;
+}
+.reportagem{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.tag-regiao{
+    background-color: #FF5722;
+    padding: 5px 15px;
+    width: 15%;
+    color: white;
+}
+.noticias img{
+    width: 300px;
+    border-radius: 16px;
+}
 
 /* =================================================================== */
 /* CONTEÚDOS DA PARTE DO "O QUE É" */
@@ -649,27 +572,50 @@ a{
 }
 
 /* =================================================================== */
-/* RESUMO NOTÍCIAS */
+/* CONTEÚDOS DE AVISO */
 /* =================================================================== */
-.resumo-noticias-topo{
+.conteudo-aviso{
     display: flex;
-    gap: 30px;
-    padding-top: 15px;
+    justify-content: space-around;
 }
-.reportagem{
+.texto-alerta{
+    max-width: 700px;
+    min-width: 700px;
+    align-items: center;
+    text-align: center;
     display: flex;
-    justify-content: space-between;
-    flex-direction: column;
 }
-.tag-regiao{
+.seca{
+    background-color: #F6D1C5;
+    min-width: 700px;
+    max-width: 700px;
+    font-size: large;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+}
+.enchente{
+    background-color: #B0DAFF;
+    min-width: 700px;
+    max-width: 700px;
+    font-size: large;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+}
+.ver-guia-s{
     background-color: #FF5722;
-    padding: 5px 15px;
-    width: 15%;
+    padding: 5px 0;
     color: white;
+    border-radius: 20px;
 }
-.noticias img{
-    width: 300px;
-    border-radius: 16px;
+.ver-guia-e{
+    background-color: #003087;
+    padding: 5px 0;
+    color: white;
+    border-radius: 20px;
 }
 
 /* =================================================================== */
@@ -688,6 +634,60 @@ a{
     cursor: pointer;
     border: none;
 }
+
+/* =================================================================== */
+/* CONTATOS DE EMERGÊNCIA */
+/* =================================================================== */
+.emergencia {
+    width: 100%;
+    min-height: 590px;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.emergencia-container {
+    background-color: #edeef8;
+    border-radius: 40px;
+    width: 230px;
+    height: 136px;
+    display: flex;
+    align-items: center;
+}
+.emergencia-titulo {
+    width: 140px;
+    margin: 0 auto;
+}
+.imgEmergencia {
+    width: 67px;
+    display: flex;
+    object-fit: contain;
+}
+.imgTelefone {
+    width: 41px;
+}
+.foneEmergencia {
+    display: flex;
+}
+.btnLigar {
+    background-color: #ff5722;
+    color: #ffffff;
+    border-radius: 11px;
+    font-size: 22px;
+    border: none;
+}
+.btnLigar-azul {
+    background-color: #1c60b9;
+}
+.emergenciaCenter{
+    justify-content: center;
+    margin: 0 auto;
+}
+.emergencia-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 80px;
+    width: 100%;
+}
+
 
 /* =================================================================== */
 /* SEÇÃO DÚVIDAS E SUGESTÕES */
@@ -725,6 +725,139 @@ a{
 }
 
 /* =================================================================== */
+/* RODAPÉ */
+/* =================================================================== */
+.footer-sos {
+    background-color: #10497E; /* Azul exato da captura de tela */
+    color: #FFFFFF;
+    padding: 20px 32px 24px 32px;
+    width: 100%;
+}
+.footer-container {
+    max-width: 1380px;
+    margin: 0 auto;
+}
+/* --- PARTE SUPERIOR --- */
+.footer-top {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    margin-bottom: 18px;
+} 
+/* Logo */
+.brand-col {
+    flex: 0 0 28%;
+    padding-right: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 4px;
+}  
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+} 
+.brand-logo {
+    width: 101.93px;
+    height: 101.93px;
+    object-fit: contain;
+    mix-blend-mode: lighten;
+    border-radius: 50%;
+}
+.brand-title {
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: 0.2px;
+}  
+.brand-slogan {
+    font-size: 16.5px;
+    font-weight: 400;
+    color: #F0F4F8;
+    letter-spacing: 0.1px;
+}
+/* Links Úteis */
+    .links-col {
+    flex: 0 0 46%;
+    border-left: 1.5px solid rgba(255, 255, 255, 0.65);
+    padding: 6px 28px 6px 32px;
+}
+/* Suporte */
+.support-col {
+    flex: 1;
+    border-left: 1.5px solid rgba(255, 255, 255, 0.65);
+    padding: 4px 20px 4px 32px;
+}
+/* Títulos das Colunas */
+.footer-col h3 {
+    font-size: 16.5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+/* Listas e Marcadores */
+.footer-col ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+.footer-col ul li {
+    margin-bottom: 4px;
+    font-size: 16px;
+    line-height: 1.3;
+    color: #F0F4F8;
+}
+.footer-col ul li::marker {
+    color: #FFFFFF;
+    font-size: 0.85em;
+}
+    
+.footer-col ul li a {
+    color: #F0F4F8;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+.footer-col ul li a:hover {
+    text-decoration: underline;
+    opacity: 0.85;
+} 
+/* --- PARTE INFERIOR --- */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    font-size: 16px;
+    color: #F0F4F8;
+    padding-top: 2px;
+}
+.bottom-divider {
+    display: inline-block;
+    width: 1.5px;
+    height: 20px;
+    background-color: rgba(255, 255, 255, 0.75);
+}
+.sources {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+} 
+.sources a {
+    color: #F0F4F8;
+    text-decoration: none;
+}
+.sources a:hover {
+    text-decoration: underline;
+}
+.sources .pipe {
+    color: rgba(255, 255, 255, 0.75);
+    font-weight: 300;
+}
+
+/* =================================================================== */
 /* RESPONSIVIDADE NOTEBOOK */
 /* =================================================================== */
 @media  (max-width:1200px){
@@ -755,14 +888,9 @@ a{
     /* DIFERENCIAIS NIÑO E NIÑA */
     /* =================================================================== */
 
-    
-    /* =================================================================== */
-    /* CONTATOS DE EMERGÊNCIA */
-    /* =================================================================== */
-
 
     /* =================================================================== */
-    /* CONTEÚDOS DA PARTE DO "O QUE É" */
+    /* RESUMO NOTÍCIAS */
     /* =================================================================== */
 
 
@@ -845,11 +973,6 @@ a{
     }
 
     /* =================================================================== */
-    /* RESUMO NOTÍCIAS */
-    /* =================================================================== */
-
-
-    /* =================================================================== */
     /* GUIAS DE AUXILIO */
     /* =================================================================== */
     .conteudo-aviso{
@@ -867,9 +990,77 @@ a{
         max-width: 500px;
         min-width: 500px;
     }
+
+    /* =================================================================== */
+    /* CONTATOS DE EMERGÊNCIA */
+    /* =================================================================== */
+
+
+    /* =================================================================== */
+    /* DÚVIDAS E SUGESTÕES */
+    /* =================================================================== */
+    .container-duvidas{
+        max-width: 1200px;
+    }
 }
 
+/* =================================================================== */
+/* RESPONSIVIDADE PARA TABLETS */
+/* =================================================================== */
+@media (max-width:960px) {
+    .container-secoes main{
+        max-width: 600px;
+    }
+    /* =================================================================== */
+    /* MENU + CABEÇALHO */
+    /* =================================================================== */
+    .container-cabecalho {
+        max-width: 600px;
+    }
 
+    /* =================================================================== */
+    /* SEÇÃO DE HERO SECTION */
+    /* =================================================================== */
+    .hero-container{
+        height: calc(60vh - 134px);
+    }
+    .hero-container h1{
+        font-size: 80px;
+    }
+    .paragrafo_1{
+        font-size: 18px;
+    }
+
+    /* =================================================================== */
+    /* RODAPÉ */
+    /* =================================================================== */
+    .footer-top {
+        flex-direction: column;
+        gap: 24px;
+    }   
+    .brand-col,
+    .links-col,
+    .support-col {
+        flex: 1 1 100%;
+        border-left: none;
+        padding: 0;
+    }
+    .links-col,
+    .support-col {
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        padding-top: 18px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        padding-top: 16px;
+    }
+    .bottom-divider {
+        display: none;
+    }
+}
 
 /* =================================================================== */
 /* RESPONSIVIDADE MOBILE */
@@ -938,16 +1129,54 @@ a{
         flex-direction: column;
         align-items: flex-start;
         width: 100%;
-      }
-      .hero-right {
+    }
+    .hero-right {
         display: none;
-      }
-      .hero-left h1{
+    }
+    .hero-left h1{
         font-size: 40px;
-      }
-      .alert-title{
+    }
+    .alert-title{
         font-size: 18px;
-      }
+    }
+
+    /* =================================================================== */
+    /* RESUMO NOTÍCIAS */
+    /* =================================================================== */
+    .resumo-noticias-topo{
+        margin: 0 5% 15%;
+        display: flex;
+        flex-direction: column;
+    }
+    .tag-regiao{
+        width: 150px;
+    }
+    .reportagem{
+        gap: 15px;
+    }
+
+    /* =================================================================== */
+    /* CONTEÚDOS DA PARTE DO "O QUE É" */
+    /* =================================================================== */
+    .titulo-secao-container{
+        padding: 5%;
+    }
+    .conteudo-o-que-e p{
+        font-size: 16px;
+        padding: 5%;
+    }
+    .img-o-que-e{
+        width: 200px;
+    }
+    .informacoes-adicionais-o-que-e{
+        flex-direction: column !important;
+        max-width: 500px;
+        margin: 5%;
+    }
+    .como-funciona{
+        min-width: 300px;
+        max-width: 300px;
+    }
 
     /* =================================================================== */
     /* DIFERENCIAIS NIÑO E NIÑA */
@@ -983,38 +1212,6 @@ a{
         background-color: #0F4C81;
         padding: 5%;;
         width: 100%;
-    }
-
-    /* ================================================================================= */
-    /* CONTATOS DE EMERGÊNCIA */
-    /* ================================================================================= */
-
-
-    /* =================================================================== */
-    /* CONTEÚDOS DA PARTE DO "O QUE É" */
-    /* =================================================================== */
-    .titulo-secao-container{
-        padding: 5%;
-    }
-    .conteudo-o-que-e p{
-        font-size: 16px;
-        padding: 5%;
-    }
-    .img-o-que-e{
-        width: 200px;
-    }
-
-    /* =================================================================== */
-    /* CONTEÚDOS DA PARTE DO "O QUE É" + COMO FUNCIONA */
-    /* =================================================================== */
-    .informacoes-adicionais-o-que-e{
-        flex-direction: column !important;
-        max-width: 500px;
-        margin: 5%;
-    }
-    .como-funciona{
-        min-width: 300px;
-        max-width: 300px;
     }
 
     /* ========================================================================== */
@@ -1073,220 +1270,21 @@ a{
         padding: 5%;
     }
 
-    /* =================================================================== */
-    /* RESUMO NOTÍCIAS */
-    /* =================================================================== */
-    .resumo-noticias-topo{
-        margin: 0 5% 15%;
-        display: flex;
-        flex-direction: column;
-    }
-    .tag-regiao{
-        width: 150px;
-    }
-    .reportagem{
-        gap: 15px;
-    }
+
+    /* ================================================================================= */
+    /* CONTATOS DE EMERGÊNCIA */
+    /* ================================================================================= */
 
 
-}
+    /* =================================================================== */
+    /* DÚVIDAS E SUGESTÕES */
+    /* =================================================================== */
+    .container-duvidas{
+        max-width: 1200px;
+    }
 
     /* =================================================================== */
     /* RODAPÉ */
     /* =================================================================== */
 
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      
-      body {
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      }
-      
-      .footer-sos {
-        background-color: #10497E; /* Azul exato da captura de tela */
-        color: #FFFFFF;
-        padding: 20px 32px 24px 32px;
-        width: 100%;
-      }
-      
-      .footer-container {
-        max-width: 1380px;
-        margin: 0 auto;
-      }
-      
-      /* --- PARTE SUPERIOR --- */
-      .footer-top {
-        display: flex;
-        align-items: stretch;
-        justify-content: flex-start;
-        margin-bottom: 18px;
-      }
-      
-      /* Coluna 1: Marca */
-      .brand-col {
-        flex: 0 0 28%;
-        padding-right: 24px;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-start;
-        padding-top: 4px;
-      }
-      
-      .brand-header {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        margin-bottom: 14px;
-      }
-      
-      .brand-logo {
-        width: 101.93px;
-        height: 101.93px;
-        object-fit: contain;
-        /* Remove o fundo preto da imagem JPG e deixa apenas os traços brancos sobre o azul */
-        mix-blend-mode: lighten;
-        border-radius: 50%;
-      }
-      
-      .brand-title {
-        display: flex;
-        flex-direction: column;
-        font-weight: 700;
-        font-size: 16px;
-        line-height: 1.2;
-        letter-spacing: 0.2px;
-      }
-      
-      .brand-slogan {
-        font-size: 16.5px;
-        font-weight: 400;
-        color: #F0F4F8;
-        letter-spacing: 0.1px;
-      }
-      
-      /* Coluna 2: Links Úteis (com borda esquerda) */
-      .links-col {
-        flex: 0 0 46%;
-        border-left: 1.5px solid rgba(255, 255, 255, 0.65);
-        padding: 6px 28px 6px 32px;
-      }
-      
-      /* Coluna 3: Suporte (com borda esquerda) */
-      .support-col {
-        flex: 1;
-        border-left: 1.5px solid rgba(255, 255, 255, 0.65);
-        padding: 4px 20px 4px 32px;
-      }
-      
-      /* Títulos das Colunas */
-      .footer-col h3 {
-        font-size: 16.5px;
-        font-weight: 700;
-        margin-bottom: 10px;
-        color: #FFFFFF;
-      }
-      
-      /* Listas e Marcadores */
-      .footer-col ul {
-        list-style-type: disc;
-        padding-left: 20px;
-      }
-      
-      .footer-col ul li {
-        margin-bottom: 4px;
-        font-size: 16px;
-        line-height: 1.3;
-        color: #F0F4F8;
-      }
-      
-      .footer-col ul li::marker {
-        color: #FFFFFF;
-        font-size: 0.85em;
-      }
-      
-      .footer-col ul li a {
-        color: #F0F4F8;
-        text-decoration: none;
-        transition: opacity 0.2s ease;
-      }
-      
-      .footer-col ul li a:hover {
-        text-decoration: underline;
-        opacity: 0.85;
-      }
-      
-      /* --- PARTE INFERIOR --- */
-      .footer-bottom {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 24px;
-        font-size: 16px;
-        color: #F0F4F8;
-        padding-top: 2px;
-      }
-      
-      .bottom-divider {
-        display: inline-block;
-        width: 1.5px;
-        height: 20px;
-        background-color: rgba(255, 255, 255, 0.75);
-      }
-      
-      .sources {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      
-      .sources a {
-        color: #F0F4F8;
-        text-decoration: none;
-      }
-      
-      .sources a:hover {
-        text-decoration: underline;
-      }
-      
-      .sources .pipe {
-        color: rgba(255, 255, 255, 0.75);
-        font-weight: 300;
-      }
-      
-      /* --- RESPONSIVIDADE (Celulares e Tablets) --- */
-      @media (max-width: 960px) {
-        .footer-top {
-          flex-direction: column;
-          gap: 24px;
-        }
-      
-        .brand-col,
-        .links-col,
-        .support-col {
-          flex: 1 1 100%;
-          border-left: none;
-          padding: 0;
-        }
-      
-        .links-col,
-        .support-col {
-          border-top: 1px solid rgba(255, 255, 255, 0.35);
-          padding-top: 18px;
-        }
-      
-        .footer-bottom {
-          flex-direction: column;
-          align-items: flex-start;
-          gap: 10px;
-          border-top: 1px solid rgba(255, 255, 255, 0.35);
-          padding-top: 16px;
-        }
-      
-        .bottom-divider {
-          display: none;
-        }
-      }
-      
+}
