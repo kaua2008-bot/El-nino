@@ -1247,14 +1247,14 @@ a{
         flex-direction: column;
         margin:15px;
         gap: 15px;
-        max-width: 400px;
+        max-width: 300px;
     }
     .texto-alerta{
         align-items: center;
     }
     .seca, .enchente{
-        max-width: 400px;
-        min-width: 400px;
+        max-width: 3%;
+        min-width: 300px;
     }
     .ver-guia-e, .ver-guia-s{
         max-width: 150px;
@@ -1267,8 +1267,8 @@ a{
     /* CONTATOS DE EMERGÊNCIA */
     /* ================================================================================= */
     .emergencia-container{
-        max-width: 400px;
-        min-width: 400px;
+        max-width: 300px;
+        min-width: 300px;
         gap: 15px;
     }
 
@@ -1276,7 +1276,7 @@ a{
     /* DÚVIDAS E SUGESTÕES */
     /* =================================================================== */
     .container-duvidas{
-        max-width: 400px;
+        max-width: 300px;
     }
     .textoDuvidas{
         flex-direction: column;
