@@ -210,7 +210,6 @@
 .hero-section {
     width: 100%;
     min-height: 360px;
-    /* Substitua 'fundo-mar.jpg' pelo caminho correto da sua imagem */
     background-image: linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.18)), url('./imagens_usadas/heroomar.jpg');
     background-size: cover;
     background-position: center;
@@ -220,7 +219,6 @@
     justify-content: center;
     padding: 40px 24px;
   }
-  
   .hero-container {
     width: 100%;
     max-width: 1180px;
@@ -229,14 +227,12 @@
     justify-content: space-between;
     gap: 32px;
   }
-  
   /* --- COLUNA ESQUERDA --- */
   .hero-left {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
   }
-  
   .hero-title {
     font-family: 'Anton', sans-serif;
     font-size: clamp(3.5rem, 6vw, 5.2rem);
@@ -246,15 +242,12 @@
     margin-bottom: 14px;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
   }
-  
   .text-white {
     color: #FFFFFF;
   }
-  
   .text-orange {
     color: #FF5714;
   }
-  
   .hero-subtitle {
     color: #FFFFFF;
     font-size: 1.125rem;
@@ -263,7 +256,6 @@
     margin-bottom: 22px;
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
   }
-  
   .btn-consultar {
     display: inline-flex;
     align-items: center;
@@ -278,17 +270,14 @@
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
     transition: background-color 0.2s ease, transform 0.2s ease;
   }
-  
   .btn-consultar:hover {
     background-color: #e64a0d;
     transform: translateY(-1px);
   }
-  
   /* --- COLUNA DIREITA (CARD DE ALERTA) --- */
   .hero-right {
     margin-right: 4%;
   }
-  
   .alert-card {
     background-color: #E33B3B;
     width: 280px;
@@ -301,14 +290,12 @@
     color: #FFFFFF;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
   }
-  
   .alert-icon {
     margin-bottom: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  
   .alert-title {
     font-size: 1.35rem;
     font-weight: 500;
@@ -317,7 +304,6 @@
     margin-bottom: 16px;
     text-transform: uppercase;
   }
-  
   .alert-text {
     font-size: 0.875rem;
     font-weight: 400;
@@ -325,7 +311,6 @@
     color: #FDECEC;
     margin-bottom: 20px;
   }
-  
   .btn-detalhes {
     display: inline-flex;
     align-items: center;
@@ -340,7 +325,6 @@
     border-radius: 6px;
     transition: background-color 0.2s ease, transform 0.2s ease;
   }
-  
   .btn-detalhes:hover {
     background-color: #e64a0d;
     transform: translateY(-1px);
@@ -371,7 +355,7 @@
 }
 
 /* =================================================================== */
-/* CONTEÚDOS DA PARTE DO "O QUE É" */
+/* CONTEÚDOS DA PARTE DO "O QUE É" + COMO FUNCIONA */
 /* =================================================================== */
 .conteudo-o-que-e{
     display: flex;
@@ -380,10 +364,6 @@
 .img-o-que-e{
     width: 300px;
 }
-
-/* =================================================================== */
-/* CONTEÚDOS DA PARTE DO "O QUE É" + COMO FUNCIONA */
-/* =================================================================== */
 .informacoes-adicionais-o-que-e{
     display: flex !important;
     flex-direction: row !important;
@@ -577,18 +557,21 @@ a{
 .conteudo-aviso{
     display: flex;
     justify-content: space-around;
+    max-width: 1200px;
+    margin: 30px 0 60px;
 }
 .texto-alerta{
-    max-width: 700px;
-    min-width: 700px;
+    max-width: 500px;
+    min-width: 200px;
     align-items: center;
     text-align: center;
     display: flex;
+    margin: 15px 0;
 }
 .seca{
     background-color: #F6D1C5;
-    min-width: 700px;
-    max-width: 700px;
+    min-width: 500px;
+    max-width: 500px;
     font-size: large;
     align-items: center;
     padding: 20px;
@@ -597,8 +580,8 @@ a{
 }
 .enchente{
     background-color: #B0DAFF;
-    min-width: 700px;
-    max-width: 700px;
+    min-width: 500px;
+    max-width: 500px;
     font-size: large;
     align-items: center;
     padding: 20px;
@@ -977,11 +960,11 @@ a{
     /* =================================================================== */
     .conteudo-aviso{
         display: flex;
-        justify-content: space-between;
         min-height: 200px;
         flex-direction: column;
-        margin:15px;
         gap: 15px;
+        max-width: 5px;
+        
     }
     .texto-alerta{
         align-items: center;
@@ -989,6 +972,9 @@ a{
     .seca, .enchente{
         max-width: 500px;
         min-width: 500px;
+    }
+    .conteudo-alerta{
+        max-width: 500px;
     }
 
     /* =================================================================== */
@@ -1011,26 +997,6 @@ a{
     .container-secoes main{
         max-width: 600px;
     }
-    /* =================================================================== */
-    /* MENU + CABEÇALHO */
-    /* =================================================================== */
-    .container-cabecalho {
-        max-width: 600px;
-    }
-
-    /* =================================================================== */
-    /* SEÇÃO DE HERO SECTION */
-    /* =================================================================== */
-    .hero-container{
-        height: calc(60vh - 134px);
-    }
-    .hero-container h1{
-        font-size: 80px;
-    }
-    .paragrafo_1{
-        font-size: 18px;
-    }
-
     /* =================================================================== */
     /* RODAPÉ */
     /* =================================================================== */
@@ -1071,6 +1037,7 @@ a{
     }
     .container-secoes main{
         width: 100%;
+        max-width: 400px;
     }
 
     /* =================================================================== */
@@ -1218,7 +1185,7 @@ a{
     /* PREVISÃO DA REGIÃO */
     /* ========================================================================== */
     .container{
-        padding:16px 12px
+        padding:16px 12px;
     }.busca,.secao{
         padding: 5%;
     }
@@ -1270,6 +1237,31 @@ a{
         padding: 5%;
     }
 
+    /* =================================================================== */
+    /* CONTEÚDOS DE AVISO */
+    /* =================================================================== */
+    .conteudo-aviso{
+        display: flex;
+        justify-content: space-between;
+        min-height: 200px;
+        flex-direction: column;
+        margin:15px;
+        gap: 15px;
+        max-width: 400px;
+    }
+    .texto-alerta{
+        align-items: center;
+    }
+    .seca, .enchente{
+        max-width: 400px;
+        min-width: 400px;
+    }
+    .ver-guia-e, .ver-guia-s{
+        max-width: 150px;
+    }
+    .conteudo-alerta{
+        max-width: 300px;
+    }
 
     /* ================================================================================= */
     /* CONTATOS DE EMERGÊNCIA */
@@ -1286,5 +1278,34 @@ a{
     /* =================================================================== */
     /* RODAPÉ */
     /* =================================================================== */
-
+    .footer-sos {
+        padding: 20px auto 0;
+        max-width: 300px;
+    }
+    .footer-top {
+        flex-direction: column;
+        gap: 24px;
+    }   
+    .brand-col,
+    .links-col,
+    .support-col {
+        flex: 1 1 100%;
+        border-left: none;
+        padding: 0;
+    }
+    .links-col,
+    .support-col {
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        padding-top: 18px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        padding-top: 16px;
+    }
+    .bottom-divider {
+        display: none;
+    }
 }
