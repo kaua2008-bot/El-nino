@@ -609,13 +609,42 @@ a{
     justify-content: space-between;
     margin-top: 30px;
 }
+.container-noticias-regiao{
+    display:flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+.noticias-regiao{
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+.inf-noticia{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:15px;
+}
+.img-noticias{
+    max-width: 300px;
+    min-width: 300px;
+    margin-top: 15px;
+}
+.tag-regiao-not{
+    background-color: #FF5722;
+    width: 100px;
+    text-align: center;
+    border-radius: 3px;
+    color:white;
+}
 .btn-regiao-not{
-    background-color: #003087;
-    color: white;
+    background-color: #F8F9FA;
+    border: 1px solid #212529;
+    color: black;
     padding: 8px 16px;
     border-radius: 14px;
     cursor: pointer;
-    border: none;
 }
 
 /* =================================================================== */
@@ -978,6 +1007,14 @@ a{
     }
 
     /* =================================================================== */
+    /* SEÇÃO NOTÍCIAS DA REGIÃO */
+    /* =================================================================== */
+    .img-noticias{
+        max-width: 200px;
+        min-width: 200px;
+    }
+
+    /* =================================================================== */
     /* CONTATOS DE EMERGÊNCIA */
     /* =================================================================== */
 
@@ -997,6 +1034,18 @@ a{
     .container-secoes main{
         max-width: 600px;
     }
+
+    /* =================================================================== */
+    /* SEÇÃO NOTÍCIAS DA REGIÃO */
+    /* =================================================================== */
+    .img-noticias{
+        max-width: 150px;
+        min-width: 150px;
+    }
+    .noticias-regiao{
+        max-width: 150px;
+    }
+
     /* =================================================================== */
     /* RODAPÉ */
     /* =================================================================== */
@@ -1261,6 +1310,22 @@ a{
     }
     .conteudo-alerta{
         max-width: 300px;
+    }
+
+    /* =================================================================== */
+    /* SEÇÃO NOTÍCIAS DA REGIÃO */
+    /* =================================================================== */
+    .container-noticias-regiao{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .noticias-regiao{
+        flex-direction: row;
+        gap: 15px;
+    }
+    .img-noticias{
+        max-height: 150px;
+        min-height: 150px;
     }
 
     /* ================================================================================= */
