@@ -211,6 +211,33 @@
     display: flex;
     justify-content: space-around;
 }
+.texto-alerta{
+    max-width: 700px;
+    min-width: 700px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}
+.seca{
+    background-color: #F6D1C5;
+    min-width: 700px;
+    max-width: 700px;
+    font-size: large;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+}
+.enchente{
+    background-color: #B0DAFF;
+    min-width: 700px;
+    max-width: 700px;
+    font-size: large;
+    align-items: center;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+}
 .ver-guia-s{
     background-color: #FF5722;
     padding: 5px 0;
@@ -820,6 +847,26 @@ a{
     /* =================================================================== */
     /* RESUMO NOTÍCIAS */
     /* =================================================================== */
+
+
+    /* =================================================================== */
+    /* GUIAS DE AUXILIO */
+    /* =================================================================== */
+    .conteudo-aviso{
+        display: flex;
+        justify-content: space-between;
+        min-height: 200px;
+        flex-direction: column;
+        margin:15px;
+        gap: 15px;
+    }
+    .texto-alerta{
+        align-items: center;
+    }
+    .seca, .enchente{
+        max-width: 500px;
+        min-width: 500px;
+    }
 }
 
 
