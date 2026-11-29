@@ -678,7 +678,7 @@ a{
 .container-duvidas{
     background-color: #CEEFFB;
     max-width: 1600px;
-    height: 81px;
+    padding: 20px;
     display: flex;
 }
 .imgInterrogacao{
@@ -1276,8 +1276,13 @@ a{
     /* DÚVIDAS E SUGESTÕES */
     /* =================================================================== */
     .container-duvidas{
-        max-width: 1200px;
+        max-width: 400px;
     }
+    .textoDuvidas{
+        flex-direction: column;
+        gap: 10px;
+    }
+    
 
     /* =================================================================== */
     /* RODAPÉ */
