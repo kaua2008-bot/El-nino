@@ -99,26 +99,33 @@
     border-radius: 36px;
     padding: 10px 20px;
     cursor: pointer;
+    align-items: center;
 }
 .btn-menu {
-    color: var(--cor-primaria-inicio);
     background-color: transparent;
 }
 .btn-menu:hover {
     background-color: var(--cor-menu-hover);
 }
 .btn-login {
-    background-color: var(--cor-primaria-inicio);
+    background-color: none;
     border: none;
-    color: var(--cor-primaria-azul-fundo);
+    color: #FF5722;
     font-weight: bold;
+    background-color: #003087;
+    display: flex;
+    align-items: center;
     transition: background-color 0.3s ease;
 }
 .btn-login:hover {
     background-color: #8bb5f1;
-    color: var(--cor-primaria-azul-fundo);
 }
-
+.icone-login{
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    object-fit: contain;
+}
 
 /* Botão Hambúrguer (Escondido no Desktop) */
 .menu-hamburguer {
@@ -1126,6 +1133,7 @@ a{
         width: 100%;
         text-align: center;
         margin-top: 10px;
+        display: flex;
     }
     .menu-hamburguer.aberto .bar:nth-child(1) {
         transform: rotate(45deg) translate(5px, 6px);
