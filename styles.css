@@ -877,6 +877,39 @@ a{
 }
 
 /* =================================================================== */
+/* PÁGINA DE LOGIN/CADASTRO */
+/* =================================================================== */
+.container-login{
+    display: flex;
+    align-items: center;
+}
+.imagem-fundo{
+    background: url("./imagens_usadas/fundoTempestade.png");
+    width: 50%;
+    padding: 20% 0;
+}
+.login{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 15px;
+}
+.img-logo-login{
+    width: 300px;
+}
+.titulo-login{
+    font-size: 50px;
+}
+.entrada-login{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.input-login{
+    width: 200px;
+}
+
+/* =================================================================== */
 /* RESPONSIVIDADE NOTEBOOK */
 /* =================================================================== */
 @media  (max-width:1200px){
