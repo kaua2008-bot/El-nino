@@ -887,26 +887,36 @@ a{
     background: url("./imagens_usadas/fundoTempestade.png");
     width: 50%;
     padding: 20% 0;
+    height: 25%;
 }
 .login{
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    gap: 15px;
+    margin: 0 10%;
+    background-color: #0b1221;
+    min-width: 448px;
+    max-width: 448px;
+    min-height: 505px;
+    max-height: 505px;
 }
 .img-logo-login{
     width: 300px;
 }
 .titulo-login{
-    font-size: 50px;
+    font-size: 32px;
+    padding: 0 15px;
 }
 .entrada-login{
     display: flex;
     flex-direction: column;
     justify-content: space-around;
+    padding: 0 24px 0;
 }
 .input-login{
-    width: 200px;
+    width: 400px;
+    height: 50px;
+    align-items: center;
 }
 
 /* =================================================================== */
