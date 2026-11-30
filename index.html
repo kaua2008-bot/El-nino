@@ -422,18 +422,26 @@
             </section>
 
             <!-- SEÇÃO DÚVIDAS E SUGESTÕES -->
-            <section>
-                <div class="container-duvidas">
-                    <img src="./imagens_usadas/interrogação.png" alt="Interrogação" class="imgInterrogacao">
-                    <div class="textoDuvidas">
-                        <div>
-                            <h2 class="tituloDuvidas">Dúvidas ou sugestões</h2>
-                            <h3 class="conteudoDuvidas">Envie sua mensagem atráves do nosso formulário</h3>
-                        </div>
-                        <button class="btnDuvidas">Abrir o formulário →</button>
-                    </div>
-                 </div>
-            </section>
+            <section class="barra-sugestoes" aria-label="Dúvidas ou sugestões">
+                <div class="barra-conteudo">
+                  <!-- Ícone circular com ponto de interrogação -->
+                  <div class="icone-container" aria-hidden="true">
+                    <div class="icone-container">
+                        <img src="/imagens_usadas/interrogação.png" alt="Ícone de dúvida" class="icone-img">
+                      </div>
+                  </div>
+            
+                  <div class="textos">
+                    <h2>Dúvidas ou sugestões</h2>
+                    <p>Envie sua mensagem através do nosso formulário</p>
+                  </div>
+                </div>
+            
+                <a href="#" class="btn-formulario">
+                  Abrir o formulário <span aria-hidden="true">&rarr;</span>
+                </a>
+              </section>
+
         </main>
     </div>
     <!--RODAPÉ-->

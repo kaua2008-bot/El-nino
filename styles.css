@@ -305,7 +305,7 @@
   }
   .alert-title {
     font-size: 1.35rem;
-    font-weight: 500;
+    font-weight: 600;
     line-height: 1.2;
     letter-spacing: 0.5px;
     margin-bottom: 16px;
@@ -887,36 +887,26 @@ a{
     background: url("./imagens_usadas/fundoTempestade.png");
     width: 50%;
     padding: 20% 0;
-    height: 25%;
 }
 .login{
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    margin: 0 10%;
-    background-color: #0b1221;
-    min-width: 448px;
-    max-width: 448px;
-    min-height: 505px;
-    max-height: 505px;
+    gap: 15px;
 }
 .img-logo-login{
     width: 300px;
 }
 .titulo-login{
-    font-size: 32px;
-    padding: 0 15px;
+    font-size: 50px;
 }
 .entrada-login{
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    padding: 0 24px 0;
 }
 .input-login{
-    width: 400px;
-    height: 50px;
-    align-items: center;
+    width: 200px;
 }
 
 /* =================================================================== */
@@ -1432,4 +1422,104 @@ a{
     .bottom-divider {
         display: none;
     }
+
 }
+    /* =================================================================== */
+    /* DÚVIDAS E SUGESTÕES */
+    /* =================================================================== */
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      
+      
+      .barra-sugestoes {
+        background-color: #dcf2fc;
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto 40px auto;
+        padding: 18px 36px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      
+      .barra-conteudo {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+      
+      .icone-container {
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .icone-img {
+        width: 36px;
+        height: 36px;
+        object-fit: contain;
+        display: block;
+      }
+      
+      .textos h2 {
+        font-size: 20px;
+        font-weight: 700;
+        color: #000000;
+        line-height: 1.25;
+        margin-bottom: 3px;
+        letter-spacing: -0.3px;
+      }
+      
+      .textos p {
+        font-size: 16px;
+        font-weight: 400;
+        color: #111111;
+        line-height: 1.3;
+      }
+      
+      .btn-formulario {
+        background-color: #11477a;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 11px;
+        font-weight: 700;
+        padding: 13px 22px;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease, transform 0.1s ease;
+      }
+      
+      .btn-formulario:hover {
+        background-color: #0d3861;
+      }
+      
+      .btn-formulario:active {
+        transform: scale(0.98);
+      }
+      
+      /* Responsividade para telas menores */
+      @media (max-width: 650px) {
+        .barra-sugestoes {
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 20px;
+        }
+      
+        .barra-conteudo {
+          gap: 16px;
+        }
+      
+        .btn-formulario {
+          align-self: flex-start;
+          margin-left: 52px;
+        }
+      }
