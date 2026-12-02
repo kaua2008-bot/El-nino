@@ -110,21 +110,19 @@
 .btn-login {
     background-color: none;
     border: none;
-    color: #FF5722;
-    font-weight: bold;
-    background-color: #003087;
-    display: flex;
-    align-items: center;
     transition: background-color 0.3s ease;
+    padding: 20px 60px;
+    background-color: none;
 }
 .btn-login:hover {
     background-color: #8bb5f1;
 }
 .icone-login{
-    width: 50px;
+    width: 90px;
     height: 50px;
     margin-left: 10px;
     object-fit: contain;
+    background-color: none;
 }
 
 /* Botão Hambúrguer (Escondido no Desktop) */
@@ -880,33 +878,25 @@ a{
 /* PÁGINA DE LOGIN/CADASTRO */
 /* =================================================================== */
 .body{
-    min-height: 100vh;
-    background: #fff;
+    width: 100%;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    justify-content: space-between;
 }
 .container-login {
-    width: 1100px;
-    height: 680px;
+    width: 1500px;
+    min-height: 750px ;
     display: grid;
-    grid-template-columns: 55% 45%;
-    border: 1px solid #e8e8e8;
+    grid-template-columns: 50% 50%;
   }
-  
   /* LADO ESQUERDO */
-  
   .painel-esquerdo {
     height: 100%;
     overflow: hidden;
 }
-
 .imagem-tempestade {
     width: 100%;
     height: 100%;
     background-image: url("./imagens_usadas/fundoTempestade.png");
-    background-size: 196% 161%;
-    background-position: 3.7% 7.6%;
     background-repeat: no-repeat;
     display: flex;
     align-items: center;
@@ -914,83 +904,57 @@ a{
     flex-direction: column;
     color: white;
 }
-
 .logo {
     width: 135px;
     height: 135px;
-    border: 1px solid white;
-    border-radius: 50%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-shadow: 0 2px 5px #000;
 }
-
-.logo span {
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.logo h1 {
-    font-family: Georgia, serif;
-    font-size: 30px;
-}
-
 .onda {
-    font-size: 27px;
+    width: 250px;
     line-height: 20px;
 }
-
 .mensagem {
     text-align: center;
     margin-top: 30px;
     text-shadow: 0 2px 5px #000;
 }
-
 .mensagem h2 {
     font-size: 25px;
     margin-bottom: 10px;
 }
-
 .mensagem p {
     font-size: 14px;
 }
-
 /* LADO DIREITO */
-
-.painel-direito {
+.painel-direito-login {
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 45px 65px;
 }
-
-form {
+.form {
     width: 100%;
     max-width: 370px;
 }
-
-form h2 {
+.form h2 {
     font-size: 27px;
     color: #171526;
     margin-bottom: 35px;
 }
-
 /* CAMPOS */
-
 .campo {
     display: flex;
     flex-direction: column;
     margin-bottom: 23px;
 }
-
 .campo label {
     font-size: 13px;
     color: #777;
     margin-bottom: 9px;
 }
-
 .campo input {
     width: 100%;
     border: none;
@@ -1001,17 +965,18 @@ form h2 {
     background: transparent;
     color: #172f50;
 }
-
 .campo input:focus {
     border-bottom: 1px solid #17375e;
 }
-
 /* BOTÃO */
-
 .btn-login {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;     
     width: 100%;
     height: 48px;
-    background: #15385f;
+    background: linear-gradient(to right, #10294A, #183F69);
     color: white;
     border: none;
     cursor: pointer;
@@ -1020,44 +985,34 @@ form h2 {
     margin-top: 5px;
     transition: .3s;
 }
-
-.btn-login span {
-    float: right;
-    margin-right: 12px;
-    font-size: 19px;
+.btn-login img {
+    position: absolute;
+    right: 16px;
 }
-
 .btn-login:hover {
     background: #24527e;
 }
-
 /* SEPARADOR */
-
 .separador {
     display: flex;
     align-items: center;
     gap: 12px;
     margin: 25px 0;
 }
-
 .separador span {
     flex: 1;
     height: 1px;
     background: #e5e8ed;
 }
-
 .separador p {
     font-size: 12px;
     color: #777;
 }
-
 /* REDES SOCIAIS */
-
 .redes-sociais {
     display: flex;
     gap: 14px;
 }
-
 .social {
     flex: 1;
     height: 46px;
@@ -1068,45 +1023,16 @@ form h2 {
     font-weight: bold;
     transition: .3s;
 }
-
 .social:hover {
     background: #f3f6fa;
 }
-
-.google {
-    color: #4285f4;
-}
-
-.google-icon {
-    background: conic-gradient(
-        from -45deg,
-        #4285f4 0deg 90deg,
-        #34a853 90deg 180deg,
-        #fbbc05 180deg 270deg,
-        #ea4335 270deg 360deg
-    );
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
-}
-
-.facebook {
-    color: #1877f2;
-}
-
-.apple {
-    color: #000;
-}
-
 /* LINK LOGIN */
-
 .cadastro {
     text-align: center;
     margin-top: 28px;
     font-size: 12px;
     color: #777;
 }
-
 .cadastro a {
     display: inline-block;
     margin-top: 8px;
@@ -1114,7 +1040,6 @@ form h2 {
     color: #17375e;
     font-weight: bold;
 }
-
 .cadastro a:hover {
     text-decoration: underline;
 }
@@ -1275,6 +1200,10 @@ form h2 {
     .container-duvidas{
         max-width: 1200px;
     }
+
+    /* =================================================================== */
+    /* PÁGINA DE LOGIN/CADASTRO */
+    /* =================================================================== */
 }
 
 /* =================================================================== */
@@ -1325,6 +1254,9 @@ form h2 {
     .bottom-divider {
         display: none;
     }
+    /* =================================================================== */
+    /* PÁGINA DE LOGIN/CADASTRO */
+    /* =================================================================== */
 }
 
 /* =================================================================== */
@@ -1633,6 +1565,36 @@ form h2 {
         display: none;
     }
 
+    /* =================================================================== */
+    /* PÁGINA DE LOGIN/CADASTRO */
+    /* =================================================================== */
+    .body{
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+    }
+    .container-login{
+        display: flex;
+        flex-direction: column;
+        max-width: 375px;
+        height: 100%;
+        background: url("./imagens_usadas/fundoTempestade.png");
+    }
+    .onda{
+        width: 150px;
+    }
+    .mensagem{
+        font-size: 24px;
+        padding-bottom: 15px;
+    }
+    .painel-direito-login{
+        padding: 20px 40px;
+    }
+    .form{
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+    }
 }
     /* =================================================================== */
     /* DÚVIDAS E SUGESTÕES */

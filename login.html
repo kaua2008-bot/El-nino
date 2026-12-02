@@ -8,65 +8,51 @@
 </head>
 <body class="body">
     <main class="container-login">
-
         <div class="painel-esquerdo-login">
             <div class="imagem-tempestade">
                 <div class="logo-login">
-                    <span>S.O.S</span>
-                    <h1>El Niño</h1>
-                    <div class="onda"></div>
+                    <img class="onda" src="./imagens_usadas/sosElNinoHomeLogo.png">
                 </div>
-
                 <div class="mensagem">
                     <h2>Bem-vindo</h2>
                     <p>Entre para continuar</p>
                 </div>
             </div>
         </div>
-
         <div class="painel-direito-login">
             <form id="loginForm" class="form">
-
                 <h2>Login</h2>
-
                 <div class="campo">
                     <label for="email">Gmail</label>
                     <input type="email" id="email"
                         placeholder="Digite seu Gmail" required>
                 </div>
-
                 <div class="campo">
                     <label for="senha">Senha</label>
                     <input type="password" id="senha"
                         placeholder="Digite sua senha" required>
                 </div>
-
                 <button type="submit" class="btn-login">
-                    Entrar <span>›</span>
+                    Entrar <img src="./imagens_usadas/setaAcesso.png">
                 </button>
-
                 <div class="separador">
                     <span></span>
                     <p>Logar com</p>
                     <span></span>
                 </div>
-
                 <div class="redes-sociais">
                     <button type="button" class="social google"
-                        onclick="loginSocial('Google')">G</button>
-
+                        onclick="loginSocial('Google')"><img src="./imagens_usadas/iconeGoogle.png"></button>
                     <button type="button" class="social facebook"
-                        onclick="loginSocial('Facebook')">f</button>
-
+                        onclick="loginSocial('Facebook')"><img src="./imagens_usadas/iconeFace.png"></button>
                     <button type="button" class="social apple"
-                        onclick="loginSocial('Apple')">●</button>
+                        onclick="loginSocial('Apple')"><img src="./imagens_usadas/iconeApple.png"></button>
                 </div>
 
                 <div class="cadastro">
                     <p>Ainda não tem uma conta?</p>
-                    <a href="#" id="cadastroLink">Cadastre-se</a>
+                    <a href="./cadastro.html" id="cadastroLink">Cadastre-se</a>
                 </div>
-
             </form>
         </div>
 
