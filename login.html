@@ -6,22 +6,70 @@
     <title>Login</title>
     <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
-    <main>
-        <div class="container-login">
-            <div class="imagem-fundo">
-                <img src="./imagens_usadas/sosElNinoHomeLogo.png" class="img-logo-login">
-            </div>
-            <div class="login">
-                <h3 class="titulo-login">Login</h3>
-                <div class="entrada-login">
-                    <input clss="input-login" placeholder="Nome completo">
-                    <input clss="input-login" placeholder="E-mail">
-                    <input clss="input-login" placeholder="Senha">
-                    <input clss="input-login" placeholder="Confirmar Senha">
+<body class="body">
+    <main class="container-login">
+
+        <div class="painel-esquerdo-login">
+            <div class="imagem-tempestade">
+                <div class="logo-login">
+                    <span>S.O.S</span>
+                    <h1>El Niño</h1>
+                    <div class="onda"></div>
+                </div>
+
+                <div class="mensagem">
+                    <h2>Bem-vindo</h2>
+                    <p>Entre para continuar</p>
                 </div>
             </div>
         </div>
+
+        <div class="painel-direito-login">
+            <form id="loginForm" class="form">
+
+                <h2>Login</h2>
+
+                <div class="campo">
+                    <label for="email">Gmail</label>
+                    <input type="email" id="email"
+                        placeholder="Digite seu Gmail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                        placeholder="Digite sua senha" required>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    Entrar <span>›</span>
+                </button>
+
+                <div class="separador">
+                    <span></span>
+                    <p>Logar com</p>
+                    <span></span>
+                </div>
+
+                <div class="redes-sociais">
+                    <button type="button" class="social google"
+                        onclick="loginSocial('Google')">G</button>
+
+                    <button type="button" class="social facebook"
+                        onclick="loginSocial('Facebook')">f</button>
+
+                    <button type="button" class="social apple"
+                        onclick="loginSocial('Apple')">●</button>
+                </div>
+
+                <div class="cadastro">
+                    <p>Ainda não tem uma conta?</p>
+                    <a href="#" id="cadastroLink">Cadastre-se</a>
+                </div>
+
+            </form>
+        </div>
+
     </main>
     <script src="./script.js"></script>
 </body>
