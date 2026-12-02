@@ -1,0 +1,276 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .container {
+    width: min(84%, 1100px);
+    height: min(75vh, 820px);
+    min-height: 480px;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    border: 1px solid #e8e8e8;
+  }
+  
+  /* LADO ESQUERDO */
+  
+  .painel-esquerdo {
+    height: 100%;
+    overflow: hidden;
+  }
+  
+  .imagem-tempestade {
+    width: 100%;
+    height: 100%;
+    background-image: url("referencia.png");
+    background-size: 196% 161%;
+    background-position: 3.7% 7.6%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+  }
+  
+  .logo {
+    width: 120px;
+    height: 120px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 0 2px 5px #000;
+  }
+  
+  .logo span {
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  .logo h1 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+  }
+  
+  .onda {
+    font-size: 25px;
+    line-height: 20px;
+  }
+  
+  .mensagem {
+    text-align: center;
+    margin-top: 25px;
+    text-shadow: 0 2px 5px #000;
+  }
+  
+  .mensagem h2 {
+    font-size: 22px;
+    margin-bottom: 9px;
+  }
+  
+  .mensagem p {
+    font-size: 12px;
+  }
+  
+  /* LADO DIREITO */
+  
+  .painel-direito {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+  }
+  
+  form {
+    width: 100%;
+    max-width: 350px;
+  }
+  
+  form h2 {
+    font-size: 24px;
+    color: #171526;
+    margin-bottom: 30px;
+  }
+  
+  /* CAMPOS */
+  
+  .campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 19px;
+  }
+  
+  .campo label {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 8px;
+  }
+  
+  .campo input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #aab5c5;
+    outline: none;
+    padding: 7px 0;
+    font-size: 13px;
+    background: transparent;
+    color: #172f50;
+  }
+  
+  .campo input:focus {
+    border-bottom: 1px solid #17375e;
+  }
+  
+  /* BOTÃO */
+  
+  .btn-login {
+    width: 100%;
+    height: 43px;
+    background: #15385f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 3px;
+    transition: .3s;
+  }
+  
+  .btn-login span {
+    float: right;
+    margin-right: 10px;
+    font-size: 17px;
+  }
+  
+  .btn-login:hover {
+    background: #24527e;
+  }
+  
+  /* SEPARADOR */
+  
+  .separador {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+  }
+  
+  .separador span {
+    flex: 1;
+    height: 1px;
+    background: #e5e8ed;
+  }
+  
+  .separador p {
+    font-size: 11px;
+    color: #777;
+  }
+  
+  /* REDES SOCIAIS */
+  
+  .redes-sociais {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .social {
+    flex: 1;
+    height: 42px;
+    background: white;
+    border: 1px solid #e0e5ed;
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: bold;
+    transition: .3s;
+  }
+  
+  .social:hover {
+    background: #f3f6fa;
+  }
+  
+  .google {
+    color: #4285f4;
+  }
+  
+  .google-icon {
+    background: conic-gradient(
+        from -45deg,
+        #4285f4 0deg 90deg,
+        #34a853 90deg 180deg,
+        #fbbc05 180deg 270deg,
+        #ea4335 270deg 360deg
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  
+  .facebook {
+    color: #1877f2;
+  }
+  
+  .apple {
+    color: #000;
+  }
+  
+  /* LINK LOGIN */
+  
+  .cadastro {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 11px;
+    color: #777;
+  }
+  
+  .cadastro a {
+    display: inline-block;
+    margin-top: 7px;
+    text-decoration: none;
+    color: #17375e;
+    font-weight: bold;
+  }
+  
+  .cadastro a:hover {
+    text-decoration: underline;
+  }
+  
+  /* RESPONSIVIDADE */
+  
+  @media (max-width: 700px) {
+    body {
+        padding: 25px 0;
+    }
+  
+    .container {
+        width: 90%;
+        height: auto;
+        min-height: auto;
+        grid-template-columns: 1fr;
+    }
+  
+    .painel-esquerdo {
+        height: 300px;
+    }
+  
+    .painel-direito {
+        padding: 35px 25px;
+    }
+  
+    form {
+        max-width: 100%;
+    }
+  }

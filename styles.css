@@ -879,34 +879,171 @@ a{
 /* =================================================================== */
 /* PÁGINA DE LOGIN/CADASTRO */
 /* =================================================================== */
-.container-login{
+.body{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.container-login {
+    width: 1500px;
+    min-height: 750px ;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  /* LADO ESQUERDO */
+  .painel-esquerdo {
+    height: 100%;
+    overflow: hidden;
+}
+.imagem-tempestade {
+    width: 100%;
+    height: 100%;
+    background-image: url("./imagens_usadas/fundoTempestade.png");
+    background-repeat: no-repeat;
     display: flex;
     align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
 }
-.imagem-fundo{
-    background: url("./imagens_usadas/fundoTempestade.png");
-    width: 50%;
-    padding: 20% 0;
-}
-.login{
+.logo {
+    width: 135px;
+    height: 135px;
     display: flex;
     flex-direction: column;
-    justify-content: space-around;
-    gap: 15px;
+    justify-content: center;
+    align-items: center;
 }
-.img-logo-login{
-    width: 300px;
+.onda {
+    width: 250px;
+    line-height: 20px;
 }
-.titulo-login{
-    font-size: 50px;
+.mensagem {
+    text-align: center;
+    margin-top: 30px;
+    text-shadow: 0 2px 5px #000;
 }
-.entrada-login{
+.mensagem h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.mensagem p {
+    font-size: 14px;
+}
+/* LADO DIREITO */
+.painel-direito-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 65px;
+}
+.form {
+    width: 100%;
+    max-width: 370px;
+}
+.form h2 {
+    font-size: 27px;
+    color: #171526;
+    margin-bottom: 35px;
+}
+/* CAMPOS */
+.campo {
     display: flex;
     flex-direction: column;
-    justify-content: space-around;
+    margin-bottom: 23px;
 }
-.input-login{
-    width: 200px;
+.campo label {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 9px;
+}
+.campo input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #aab5c5;
+    outline: none;
+    padding: 9px 0;
+    font-size: 14px;
+    background: transparent;
+    color: #172f50;
+}
+.campo input:focus {
+    border-bottom: 1px solid #17375e;
+}
+/* BOTÃO */
+.btn-login {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    width: 100%;
+    height: 48px;
+    background: linear-gradient(to right, #10294A, #183F69);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 5px;
+    transition: .3s;
+}
+.btn-login img {
+    position: absolute;
+    right: 16px;
+}
+.btn-login:hover {
+    background: #24527e;
+}
+/* SEPARADOR */
+.separador {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+.separador span {
+    flex: 1;
+    height: 1px;
+    background: #e5e8ed;
+}
+.separador p {
+    font-size: 12px;
+    color: #777;
+}
+/* REDES SOCIAIS */
+.redes-sociais {
+    display: flex;
+    gap: 14px;
+}
+.social {
+    flex: 1;
+    height: 46px;
+    background: white;
+    border: 1px solid #e0e5ed;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    transition: .3s;
+}
+.social:hover {
+    background: #f3f6fa;
+}
+/* LINK LOGIN */
+.cadastro {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 12px;
+    color: #777;
+}
+.cadastro a {
+    display: inline-block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #17375e;
+    font-weight: bold;
+}
+.cadastro a:hover {
+    text-decoration: underline;
 }
 
 /* =================================================================== */
